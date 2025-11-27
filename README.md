@@ -64,10 +64,18 @@ pre-commit run --all-files
 ### Project Structure
 ```
 .
+├── scripts/
+│   └── sync_versions.py    # Syncs versions between pyproject.toml and pre-commit
 ├── src/
-│   └── __init__.py
+│   ├── __init__.py
+│   └── feature/            # Example feature module
+│       ├── __init__.py
+│       ├── code.py         # Feature implementation
+│       └── tests/          # Tests live alongside code
+│           └── test_code.py
 ├── .gitignore
 ├── .pre-commit-config.yaml
+├── LICENSE
 ├── pyproject.toml
 └── README.md
 ```
